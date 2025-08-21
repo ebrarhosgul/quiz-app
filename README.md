@@ -3,8 +3,8 @@
 A fun and interactive quiz application built with **React**.  
 Users can start a quiz, select answers, and see how many answers they got correct.
 
-<!-- ## 🚀 Live Demo  
-Check out the live version here: [QuizApp on Vercel](https://my-vercel-url.vercel.app) -->
+## 🚀 Live Demo  
+Check out the live version here: [QuizApp on Vercel](https://quiz-app-ebrar.vercel.app/) 
 
 ## 🚀 Features
 - Fetches trivia questions from an API
